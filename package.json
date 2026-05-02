@@ -1,0 +1,18 @@
+{
+    "name":  "tech-stack-detector",
+    "version":  "1.0.0",
+    "type":  "module",
+    "description":  "Inspect each website to detect its tech stack (CMS, JS framework, hosting, marketing tools) from HTML and headers.",
+    "main":  "index.js",
+    "scripts":  {
+                    "start":  "node index.js"
+                },
+    "engines":  {
+                    "node":  "\u003e=18"
+                },
+    "license":  "MIT",
+    "dependencies":  {
+                         "csv-parse":  "latest",
+                         "csv-stringify":  "latest"
+                     }
+}
